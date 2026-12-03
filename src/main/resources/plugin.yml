@@ -1,0 +1,24 @@
+name: DarkWorld
+version: '${version}'
+main: pl.darkworld.DarkWorldPlugin
+api-version: '1.21'
+description: Ciemny, płaski wymiar otwierany diamentem wrzuconym do rzeki
+author: You
+
+commands:
+  darkworld:
+    description: Zarządzanie ciemnym światem
+    usage: /<command> <tp|remove|reload>
+    aliases: [dw]
+    permission: darkworld.admin
+
+permissions:
+  darkworld.admin:
+    description: Komendy administracyjne
+    default: op
+  darkworld.create:
+    description: Tworzenie portalu diamentem
+    default: true
+  darkworld.use:
+    description: Korzystanie z portali
+    default: true

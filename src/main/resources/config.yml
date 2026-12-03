@@ -1,0 +1,19 @@
+# Nazwa folderu świata
+world-name: dark_world
+
+# Jak ciemno ma być (0-80). 35 = ok. 35% ciemniej niż w pełnym dniu.
+# Czas w świecie jest zamrożony na wyliczonej godzinie.
+darkness-percent: 35
+
+# Portal powstaje tylko, gdy diament wpadnie do wody w biomie rzeki.
+# Ustaw false, żeby działał w każdej wodzie.
+require-river: true
+
+# Promień portalu: 1 = 3x3, 2 = 5x5
+portal-radius: 1
+
+# Czy zabierać diament przy tworzeniu portalu
+consume-diamond: true
+
+# Odstęp (s) między kolejnymi teleportacjami gracza
+cooldown-seconds: 3
